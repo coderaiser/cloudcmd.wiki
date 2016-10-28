@@ -15,3 +15,4 @@
 * [ ] [feature(cloudcmd) add deepword](https://github.com/coderaiser/cloudcmd/commit/e7467199f2086af4ea47295d3d77a130bd1af8fc)
 * [ ] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65)
 * [ ] [docs(help) "```" -> "`"] (https://github.com/coderaiser/cloudcmd/commit/cb753ec0486fdcd01cf47c041aa13c41726c8c62)
+* [x] [docs(help) Start: add command line parameters](https://github.com/coderaiser/cloudcmd/commit/13f150bca42861e95e00e851c17cef015b9259ec) ([ca813ae](https://github.com/cloudcmd/ru/commit/ca813aefd7ae21f81b58f11ec5f41dd8b490b45e))

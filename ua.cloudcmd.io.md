@@ -8,7 +8,7 @@
 
 Після додавання перекладу слід вказати посилання на комміт, або посилання на пул ріквест поруч з посиланням на зміну.
 
-Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
+Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
 * [ ] [Ac7b345] (https://github.com/coderaiser/cloudcmd/commit/ac7b345de771952db9bfda1e3b5ef363efa9582e)

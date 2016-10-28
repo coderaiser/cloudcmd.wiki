@@ -1,3 +1,3 @@
-Welcome to the cloudcmd wiki!
+## Cloud Commander community wiki
 
-Here is main information about Cloud Commander and development process.
+Cloud Commander is an orthodox web file manager with console and editor. Will help you manage the server and work with files, directories and programs in browser from any computer, mobile or tablet.

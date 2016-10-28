@@ -10,4 +10,5 @@
 Для добавления перевода следует изменить содержимое файла [index.md](https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
-* [ ] [ac7b345](https://github.com/coderaiser/cloudcmd/commit/ac7b345de771952db9bfda1e3b5ef363efa9582e)
+* [ ] [docs(readme) "Cloud Commander orthodox" -> "Cloud Commander is an orthodox"] (https://github.com/coderaiser/cloudcmd/commit/ac7b345de771952db9bfda1e3b5ef363efa9582e)
+* [ ] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65)

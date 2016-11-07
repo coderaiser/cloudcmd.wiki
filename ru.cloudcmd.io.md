@@ -10,6 +10,7 @@
 Для добавления перевода следует изменить содержимое файла [index.md](https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
+* [ ] [feature(cloudcmd) rm --html-dialogs: they do nothing](https://github.com/coderaiser/cloudcmd/commit/0d28be523ee94e2eacb794e1cc2b7f05ff568fce)
 * [ ] [docs(readme) Get involved](https://github.com/coderaiser/cloudcmd/commit/7645daa9f63a08a115f83fbed6ab761ef352e8c0)
 * [ ] [docs(readme) "Cloud Commander orthodox" -> "Cloud Commander is an orthodox"] (https://github.com/coderaiser/cloudcmd/commit/ac7b345de771952db9bfda1e3b5ef363efa9582e)
 * [ ] [docs(readme) es2015-ify](https://github.com/coderaiser/cloudcmd/commit/3a9963c81bd8dda51000476a46ff65cf1a867184)

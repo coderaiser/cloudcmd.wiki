@@ -11,6 +11,7 @@
 Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
+* [ ] [docs(help) add configDialog](https://github.com/coderaiser/cloudcmd/commit/3f02e9283258b2b4d531d7edd78b3648e6501651)
 * [ ] [feature(cloudcmd) add --no-config-dialog: add ability to hide config dialog](https://github.com/coderaiser/cloudcmd/commit/b4c5b5a77ac689b4351025557e1f46e20c039da8)
 * [ ] [feature(cloudcmd) rm --html-dialogs: do nothing](https://github.com/coderaiser/cloudcmd/commit/6eef5a242d13f0e9bad69bcfdc2360176a9413b6)
 * [ ] [docs(readme) Get involved](https://github.com/coderaiser/cloudcmd/commit/7645daa9f63a08a115f83fbed6ab761ef352e8c0)

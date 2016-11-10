@@ -10,6 +10,7 @@
 Для добавления перевода следует изменить содержимое файла [index.md](https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
+* [ ] [feature(cloudcmd) add ability to disable console with "--no-console"] (https://github.com/coderaiser/cloudcmd/commit/c3c008ff720f90281aea91bbd1539403bbca4fa1)
 * [ ] [docs(help) add configDialog](https://github.com/coderaiser/cloudcmd/commit/9d3556e557fc33481ddfffd650bf1fbc7368dc8a)
 * [ ] [feature(cloudcmd) add --no-config-dialog: add ability to hide config dialog](https://github.com/coderaiser/cloudcmd/commit/b4c5b5a77ac689b4351025557e1f46e20c039da8)
 * [ ] [feature(cloudcmd) rm --html-dialogs: do nothing](https://github.com/coderaiser/cloudcmd/commit/6eef5a242d13f0e9bad69bcfdc2360176a9413b6)

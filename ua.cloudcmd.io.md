@@ -14,7 +14,6 @@
 * [ ] [feature(cloudcmd) add ability to disable console with "--no-console"] (https://github.com/coderaiser/cloudcmd/commit/c3c008ff720f90281aea91bbd1539403bbca4fa1)
 * [ ] [docs(help) add configDialog](https://github.com/coderaiser/cloudcmd/commit/9d3556e557fc33481ddfffd650bf1fbc7368dc8a)
 * [ ] [feature(cloudcmd) add --no-config-dialog: add ability to hide config dialog](https://github.com/coderaiser/cloudcmd/commit/b4c5b5a77ac689b4351025557e1f46e20c039da8)
-* [ ] [feature(cloudcmd) rm --html-dialogs: do nothing](https://github.com/coderaiser/cloudcmd/commit/6eef5a242d13f0e9bad69bcfdc2360176a9413b6)
 * [ ] [docs(readme) Get involved](https://github.com/coderaiser/cloudcmd/commit/7645daa9f63a08a115f83fbed6ab761ef352e8c0)
 * [ ] [docs(readme) "Cloud Commander orthodox" -> "Cloud Commander is an orthodox"] (https://github.com/coderaiser/cloudcmd/commit/ac7b345de771952db9bfda1e3b5ef363efa9582e)
 * [ ] [docs(readme) es2015-ify](https://github.com/coderaiser/cloudcmd/commit/3a9963c81bd8dda51000476a46ff65cf1a867184)

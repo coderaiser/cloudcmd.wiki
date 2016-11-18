@@ -11,6 +11,7 @@
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
 * [ ] [feature(cloudcmd) add ability to set packer with: --packer: "tar" or "zip"](https://github.com/coderaiser/cloudcmd/commit/689dd037c112d36dfe8e6650bd0a60bd9d761fa9)
+* [ ] [docs(readme) Console: Environment variables](https://github.com/coderaiser/cloudcmd/commit/ec269d967158a8c07566969b4f26a669b4866a47)
 * [ ] [docs(help) Start: deepword](https://github.com/coderaiser/cloudcmd/commit/e0ad32c04458e6aeaf13372a55b59b59a56db7bc)
 * [ ] [feature(package) console-io v3.0.0](https://github.com/coderaiser/cloudcmd/commit/76125f45ae8c101fafe34d3d8b7eb5c51c0cc980)
 * [ ] [feature(cloudcmd) add ability to disable console with "--no-console"] (https://github.com/coderaiser/cloudcmd/commit/c3c008ff720f90281aea91bbd1539403bbca4fa1)

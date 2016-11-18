@@ -11,6 +11,7 @@
 Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
+* [ ] [feature(cloudcmd) add ability to set packer with: --packer: "tar" or "zip"](https://github.com/coderaiser/cloudcmd/commit/689dd037c112d36dfe8e6650bd0a60bd9d761fa9)
 * [ ] [feature(package) console-io v3.0.0](https://github.com/coderaiser/cloudcmd/commit/76125f45ae8c101fafe34d3d8b7eb5c51c0cc980)
 * [ ] [feature(cloudcmd) add ability to disable console with "--no-console"] (https://github.com/coderaiser/cloudcmd/commit/c3c008ff720f90281aea91bbd1539403bbca4fa1)
 * [ ] [docs(help) add configDialog](https://github.com/coderaiser/cloudcmd/commit/9d3556e557fc33481ddfffd650bf1fbc7368dc8a)

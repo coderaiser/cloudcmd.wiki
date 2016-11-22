@@ -11,7 +11,7 @@
 Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
-* [x] [docs(help) Polietilena -> Olena Zalitok](https://github.com/coderaiser/cloudcmd/commit/ce2c45aa44e63304de765960e940663aaff2c4a1) ([2644e0](https://github.com/cloudcmd/ua/commit/2644e09e7839b2eeb8c244201162720aee234856))
+* [x] [docs(help) Polietilena -> Olena Zalitok](https://github.com/coderaiser/cloudcmd/commit/ce2c45aa44e63304de765960e940663aaff2c4a1) ([#2644e0](https://github.com/cloudcmd/ua/commit/2644e09e7839b2eeb8c244201162720aee234856))
 * [ ] [docs(help) variables -> Variables](https://github.com/coderaiser/cloudcmd/commit/377149948e1953c3e2a6c9af434f6ec342b57976)
 * [ ] [feature(cloudcmd) add ability to set packer with: --packer: "tar" or "zip"](https://github.com/coderaiser/cloudcmd/commit/689dd037c112d36dfe8e6650bd0a60bd9d761fa9)
 * [ ] [docs(help) Start: deepword](https://github.com/coderaiser/cloudcmd/commit/e0ad32c04458e6aeaf13372a55b59b59a56db7bc)
@@ -24,7 +24,7 @@
 * [ ] [docs(readme) "Cloud Commander orthodox" -> "Cloud Commander is an orthodox"] (https://github.com/coderaiser/cloudcmd/commit/ac7b345de771952db9bfda1e3b5ef363efa9582e)
 * [ ] [docs(readme) es2015-ify](https://github.com/coderaiser/cloudcmd/commit/3a9963c81bd8dda51000476a46ff65cf1a867184)
 * [ ] [feature(cloudcmd) add deepword](https://github.com/coderaiser/cloudcmd/commit/e7467199f2086af4ea47295d3d77a130bd1af8fc)
-* [x] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65) ([596e27](https://github.com/cloudcmd/ua/commit/596e27504e119254271116b596adfc3952798417))
-* [x] [docs(help) "```" -> "`"] (https://github.com/coderaiser/cloudcmd/commit/cb753ec0486fdcd01cf47c041aa13c41726c8c62) ([fbeace9](https://github.com/cloudcmd/ua/commit/fbeace9a87b7a6dabac93a11b9137491415f03f8))
+* [x] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65) ([#596e27](https://github.com/cloudcmd/ua/commit/596e27504e119254271116b596adfc3952798417))
+* [x] [docs(help) "```" -> "`"] (https://github.com/coderaiser/cloudcmd/commit/cb753ec0486fdcd01cf47c041aa13c41726c8c62) ([#fbeace9](https://github.com/cloudcmd/ua/commit/fbeace9a87b7a6dabac93a11b9137491415f03f8))
 * [x] [docs(help) Menu: add "\n"](https://github.com/coderaiser/cloudcmd/commit/6dd26f27093df66fa238fa7b2bd84dd10fa41b05)
-([f20870](https://github.com/cloudcmd/ua/commit/f20870025a7e5c8e2542678a67709e6fbae5be16))
+([#f20870](https://github.com/cloudcmd/ua/commit/f20870025a7e5c8e2542678a67709e6fbae5be16))

@@ -11,7 +11,7 @@
 Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
-* [ ] [docs(help) Polietilena -> Olena Zalitok](https://github.com/coderaiser/cloudcmd/commit/ce2c45aa44e63304de765960e940663aaff2c4a1)
+* [x] [docs(help) Polietilena -> Olena Zalitok](https://github.com/coderaiser/cloudcmd/commit/ce2c45aa44e63304de765960e940663aaff2c4a1) ([f34aca](https://github.com/cloudcmd/ru/commit/f34aca636f801a63362820d51ba35e7ded50a57b)
 * [ ] [docs(help) variables -> Variables](https://github.com/coderaiser/cloudcmd/commit/377149948e1953c3e2a6c9af434f6ec342b57976)
 * [ ] [feature(cloudcmd) add ability to set packer with: --packer: "tar" or "zip"](https://github.com/coderaiser/cloudcmd/commit/689dd037c112d36dfe8e6650bd0a60bd9d761fa9)
 * [ ] [docs(help) Start: deepword](https://github.com/coderaiser/cloudcmd/commit/e0ad32c04458e6aeaf13372a55b59b59a56db7bc)

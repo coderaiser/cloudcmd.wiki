@@ -23,7 +23,7 @@
 * [ ] [docs(readme) Get involved](https://github.com/coderaiser/cloudcmd/commit/7645daa9f63a08a115f83fbed6ab761ef352e8c0)
 * [ ] [docs(readme) "Cloud Commander orthodox" -> "Cloud Commander is an orthodox"] (https://github.com/coderaiser/cloudcmd/commit/ac7b345de771952db9bfda1e3b5ef363efa9582e)
 * [ ] [docs(readme) es2015-ify](https://github.com/coderaiser/cloudcmd/commit/3a9963c81bd8dda51000476a46ff65cf1a867184)
-* [ ] [feature(cloudcmd) add deepword](https://github.com/coderaiser/cloudcmd/commit/e7467199f2086af4ea47295d3d77a130bd1af8fc)
+* [x] [feature(cloudcmd) add deepword](https://github.com/coderaiser/cloudcmd/commit/e7467199f2086af4ea47295d3d77a130bd1af8fc)(#314caa0)[https://github.com/cloudcmd/ua/pull/2/commits/314caa0fcce54a848b149661719f1403a4c50014)
 * [x] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65) ([#596e27](https://github.com/cloudcmd/ua/commit/596e27504e119254271116b596adfc3952798417))
 * [x] [docs(help) "```" -> "`"] (https://github.com/coderaiser/cloudcmd/commit/cb753ec0486fdcd01cf47c041aa13c41726c8c62) ([#fbeace9](https://github.com/cloudcmd/ua/commit/fbeace9a87b7a6dabac93a11b9137491415f03f8))
 * [x] [docs(help) Menu: add "\n"](https://github.com/coderaiser/cloudcmd/commit/6dd26f27093df66fa238fa7b2bd84dd10fa41b05)

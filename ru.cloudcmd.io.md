@@ -10,7 +10,7 @@
 Для добавления перевода следует изменить содержимое файла [index.md](https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
-* [x] [docs(help) Polietilena -> Olena Zalitok](https://github.com/coderaiser/cloudcmd/commit/ce2c45aa44e63304de765960e940663aaff2c4a1) ([f34aca](https://github.com/cloudcmd/ru/commit/f34aca636f801a63362820d51ba35e7ded50a57b))
+* [x] [docs(help) Polietilena -> Olena Zalitok](https://github.com/coderaiser/cloudcmd/commit/ce2c45aa44e63304de765960e940663aaff2c4a1) ([#f34aca6](https://github.com/cloudcmd/ru/commit/f34aca636f801a63362820d51ba35e7ded50a57b))
 * [ ] [docs(help) variables -> Variables](https://github.com/coderaiser/cloudcmd/commit/377149948e1953c3e2a6c9af434f6ec342b57976)
 * [ ] [feature(cloudcmd) add ability to set packer with: --packer: "tar" or "zip"](https://github.com/coderaiser/cloudcmd/commit/689dd037c112d36dfe8e6650bd0a60bd9d761fa9)
 * [ ] [docs(readme) Console: Environment variables](https://github.com/coderaiser/cloudcmd/commit/ec269d967158a8c07566969b4f26a669b4866a47)
@@ -24,4 +24,4 @@
 * [ ] [feature(cloudcmd) add deepword](https://github.com/coderaiser/cloudcmd/commit/e7467199f2086af4ea47295d3d77a130bd1af8fc)
 * [ ] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65)
 * [ ] [docs(help) "```" -> "`"] (https://github.com/coderaiser/cloudcmd/commit/cb753ec0486fdcd01cf47c041aa13c41726c8c62)
-* [x] [docs(help) Start: add command line parameters](https://github.com/coderaiser/cloudcmd/commit/13f150bca42861e95e00e851c17cef015b9259ec) ([ca813ae](https://github.com/cloudcmd/ru/commit/ca813aefd7ae21f81b58f11ec5f41dd8b490b45e))
+* [x] [docs(help) Start: add command line parameters](https://github.com/coderaiser/cloudcmd/commit/13f150bca42861e95e00e851c17cef015b9259ec) ([#ca813aef](https://github.com/cloudcmd/ru/commit/ca813aefd7ae21f81b58f11ec5f41dd8b490b45e))

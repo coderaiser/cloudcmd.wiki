@@ -23,6 +23,6 @@
 * [x] [docs(readme) Get involved](https://github.com/coderaiser/cloudcmd/commit/7645daa9f63a08a115f83fbed6ab761ef352e8c0) ([#1e9771b](https://github.com/cloudcmd/ru/commit/1e9771b467ed4bbfd9d5f11ca90bc89d0be4d9e6))
 * [x] [docs(readme) es2015-ify](https://github.com/coderaiser/cloudcmd/commit/3a9963c81bd8dda51000476a46ff65cf1a867184) ([#134106e](https://github.com/cloudcmd/ru/commit/134106e08a3986a5af1a6278802489cababe9e3a))
 * [ ] [feature(cloudcmd) add deepword](https://github.com/coderaiser/cloudcmd/commit/e7467199f2086af4ea47295d3d77a130bd1af8fc)
-* [ ] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65)
+* [x] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65)
 * [ ] [docs(help) "```" -> "`"] (https://github.com/coderaiser/cloudcmd/commit/cb753ec0486fdcd01cf47c041aa13c41726c8c62)
 * [x] [docs(help) Start: add command line parameters](https://github.com/coderaiser/cloudcmd/commit/13f150bca42861e95e00e851c17cef015b9259ec) ([#ca813aef](https://github.com/cloudcmd/ru/commit/ca813aefd7ae21f81b58f11ec5f41dd8b490b45e))

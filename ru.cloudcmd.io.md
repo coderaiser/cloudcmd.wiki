@@ -15,7 +15,7 @@
 * [ ] [docs(help) variables -> Variables](https://github.com/coderaiser/cloudcmd/commit/377149948e1953c3e2a6c9af434f6ec342b57976)
 * [ ] [feature(cloudcmd) add ability to set packer with: --packer: "tar" or "zip"](https://github.com/coderaiser/cloudcmd/commit/689dd037c112d36dfe8e6650bd0a60bd9d761fa9)
 * [ ] [docs(readme) Console: Environment variables](https://github.com/coderaiser/cloudcmd/commit/ec269d967158a8c07566969b4f26a669b4866a47)
-* [x] [docs(help) Start: deepword](https://github.com/coderaiser/cloudcmd/commit/e0ad32c04458e6aeaf13372a55b59b59a56db7bc)
+* [x] [docs(help) Start: deepword](https://github.com/coderaiser/cloudcmd/commit/e0ad32c04458e6aeaf13372a55b59b59a56db7bc) ([#40c29c0](https://github.com/cloudcmd/ru/commit/40c29c015c4e9abfcd36432ae5915997d5a54d1c)
 * [ ] [feature(package) console-io v3.0.0](https://github.com/coderaiser/cloudcmd/commit/76125f45ae8c101fafe34d3d8b7eb5c51c0cc980)
 * [x] [feature(cloudcmd) add ability to disable console with "--no-console"] (https://github.com/coderaiser/cloudcmd/commit/c3c008ff720f90281aea91bbd1539403bbca4fa1) ([#aa2dce9](https://github.com/cloudcmd/ru/commit/aa2dce9a9f86c89b23b410e76b2a35c8aea73094))
 * [x] [docs(help) add configDialog](https://github.com/coderaiser/cloudcmd/commit/9d3556e557fc33481ddfffd650bf1fbc7368dc8a) ([#63e4c88](https://github.com/cloudcmd/ru/commit/63e4c884fa28c0d9fe6d1017c7454911e5e0348f))

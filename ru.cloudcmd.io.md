@@ -10,6 +10,7 @@
 Для добавления перевода следует изменить содержимое файла [index.md](https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
+* [ ] [feature(sort) add hot keys](https://github.com/coderaiser/cloudcmd/commit/459cb5c1dbad2d984ca833b317c871142df21d1a)
 * [ ] [feature(edit-names) add ability to edit file names in editor](https://github.com/coderaiser/cloudcmd/commit/6e7e99201e2199abba04ec6ce1f89baed76ff7dd)
 * [x] [feature(cloudcmd) add plugins](https://github.com/coderaiser/cloudcmd/commit/4d14071ede48ff9ab74676db53e309df0eebbb24) ([#07ea290](https://github.com/cloudcmd/ru/commit/07ea290c263b0eb9c30d27794fde968e938f602d))
 * [x] [docs(help) Polietilena -> Olena Zalitok](https://github.com/coderaiser/cloudcmd/commit/ce2c45aa44e63304de765960e940663aaff2c4a1) ([#f34aca6](https://github.com/cloudcmd/ru/commit/f34aca636f801a63362820d51ba35e7ded50a57b))

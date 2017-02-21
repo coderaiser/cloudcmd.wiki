@@ -7,5 +7,5 @@ Cloud Commander is an orthodox web file manager with console and editor. Will he
 One of the commitment to Cloud Commander development is keeping up to date translations of the main site.
 Here is list of currently supported translations pages:
 
-* [Russian](https://github.com/coderaiser/cloudcmd/wiki/ru.cloudcmd.io)
-* [Ukrainian](https://github.com/coderaiser/cloudcmd/wiki/ua.cloudcmd.io) 
+- 🇷🇺  [Russian](https://github.com/coderaiser/cloudcmd/wiki/ru.cloudcmd.io)
+- 🇺🇦  [Ukrainian](https://github.com/coderaiser/cloudcmd/wiki/ua.cloudcmd.io) 

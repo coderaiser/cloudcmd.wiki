@@ -11,6 +11,7 @@
 Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
+* [ ] [feature(terminal) add optional --terminal support](https://github.com/coderaiser/cloudcmd/commit/db2a58ca44af1728454d11deade8f2e45423f313)
 * [ ] [feature(sort) add hot keys](https://github.com/coderaiser/cloudcmd/commit/04a63da6ab3faca0aa765e9c3613cd52bb35aa71)
 * [ ] [feature(edit-names) add ability to edit file names in editor](https://github.com/coderaiser/cloudcmd/commit/6e7e99201e2199abba04ec6ce1f89baed76ff7dd)
 * [ ] [feature(cloudcmd) add plugins](https://github.com/coderaiser/cloudcmd/commit/4d14071ede48ff9ab74676db53e309df0eebbb24)

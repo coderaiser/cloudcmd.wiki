@@ -10,6 +10,7 @@
 Для добавления перевода следует изменить содержимое файла [index.md](https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
+* [ ] [feature(env) add env vars CLOUDCMD_TERMINAL, CLOUDCMD_TERMINAL_PATH](https://github.com/coderaiser/cloudcmd/commit/85676cf02304268b7552f6b43ff36876c41e4aaf)
 * [ ] [feature(terminal) add optional --terminal support](https://github.com/coderaiser/cloudcmd/commit/db2a58ca44af1728454d11deade8f2e45423f313)
 * [ ] [feature(sort) add hot keys](https://github.com/coderaiser/cloudcmd/commit/04a63da6ab3faca0aa765e9c3613cd52bb35aa71)
 * [ ] [feature(edit-names) add ability to edit file names in editor](https://github.com/coderaiser/cloudcmd/commit/6e7e99201e2199abba04ec6ce1f89baed76ff7dd)

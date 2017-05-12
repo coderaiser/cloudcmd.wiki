@@ -11,6 +11,7 @@
 Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
+* [ ] [feature(cloudcmd) add ability to override editor with CLOUDCMD_EDITOR environment variable](https://github.com/coderaiser/cloudcmd/commit/958973b57c717c4bda18647db4b6f3a853b0300a)
 * [ ] [feature(cloudcmd) add ability to override modules](https://github.com/coderaiser/cloudcmd/commit/51481fb054be31b5e76bf809d04bee0527891f5f)
 * [ ] [feature(env) add env vars CLOUDCMD_TERMINAL, CLOUDCMD_TERMINAL_PATH](https://github.com/coderaiser/cloudcmd/commit/85676cf02304268b7552f6b43ff36876c41e4aaf)
 * [ ] [feature(terminal) add optional --terminal support](https://github.com/coderaiser/cloudcmd/commit/db2a58ca44af1728454d11deade8f2e45423f313)

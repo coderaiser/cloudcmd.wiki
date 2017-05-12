@@ -22,7 +22,7 @@
 * [ ] [docs(readme) Console: Environment variables](https://github.com/coderaiser/cloudcmd/commit/ec269d967158a8c07566969b4f26a669b4866a47)
 * [x] [docs(help) Start: deepword](https://github.com/coderaiser/cloudcmd/commit/e0ad32c04458e6aeaf13372a55b59b59a56db7bc) ([#40c29c0](https://github.com/cloudcmd/ru/commit/40c29c015c4e9abfcd36432ae5915997d5a54d1c))
 * [ ] [feature(package) console-io v3.0.0](https://github.com/coderaiser/cloudcmd/commit/76125f45ae8c101fafe34d3d8b7eb5c51c0cc980)
-* [x] [feature(cloudcmd) add ability to disable console with "--no-console"] (https://github.com/coderaiser/cloudcmd/commit/c3c008ff720f90281aea91bbd1539403bbca4fa1) ([#aa2dce9](https://github.com/cloudcmd/ru/commit/aa2dce9a9f86c89b23b410e76b2a35c8aea73094))
+* [x] [feature(cloudcmd) add ability to disable console with "--no-console"](https://github.com/coderaiser/cloudcmd/commit/c3c008ff720f90281aea91bbd1539403bbca4fa1) ([#aa2dce9](https://github.com/cloudcmd/ru/commit/aa2dce9a9f86c89b23b410e76b2a35c8aea73094))
 * [x] [docs(help) add configDialog](https://github.com/coderaiser/cloudcmd/commit/9d3556e557fc33481ddfffd650bf1fbc7368dc8a) ([#63e4c88](https://github.com/cloudcmd/ru/commit/63e4c884fa28c0d9fe6d1017c7454911e5e0348f))
 * [x] [feature(cloudcmd) add --no-config-dialog: add ability to hide config dialog](https://github.com/coderaiser/cloudcmd/commit/b4c5b5a77ac689b4351025557e1f46e20c039da8) ([#217446a](https://github.com/cloudcmd/ru/commit/217446a9830c42fe5f2b155ed1ba1564d32e42db))
 * [x] [docs(readme) Get involved](https://github.com/coderaiser/cloudcmd/commit/7645daa9f63a08a115f83fbed6ab761ef352e8c0) ([#1e9771b](https://github.com/cloudcmd/ru/commit/1e9771b467ed4bbfd9d5f11ca90bc89d0be4d9e6))

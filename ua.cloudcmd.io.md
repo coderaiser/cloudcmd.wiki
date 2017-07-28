@@ -11,6 +11,7 @@
 Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
+* [ ] [feature(contact) add ability to hide contact button with --no-contact (#125)](https://github.com/coderaiser/cloudcmd/commit/a5656d15b41bc5b9ec88f8d6b43f5bfcfd112173)
 * [ ] [feature(cloudcmd) --name: add ability to set tab name in web browser](https://github.com/coderaiser/cloudcmd/commit/9cdca9efe52d994a576f1c68c82f36cbbc97582c)
 * [ ] [feature(cloudcmd) rm config option: minify](https://github.com/coderaiser/cloudcmd/commit/03dbb4489b6072a6f3d861465df063e39622d664)
 * [ ] [feature(cloudcmd) add ability to override editor with CLOUDCMD_EDITOR environment variable](https://github.com/coderaiser/cloudcmd/commit/958973b57c717c4bda18647db4b6f3a853b0300a)

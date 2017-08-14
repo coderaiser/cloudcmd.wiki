@@ -10,6 +10,7 @@
 Для добавления перевода следует изменить содержимое файла [index.md](https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
+* [ ] [docs(readme) filePicker: add "\n"](https://github.com/coderaiser/cloudcmd/commit/d39850809b7a167d299ebf2b779093c92d167c57)
 * [ ] [feature(cloudcmd) add support of CLOUDCMD_ONE_PANEL_MODE (#64)](https://github.com/coderaiser/cloudcmd/commit/cc1205f6b48f8d995248705f6fb5fc1ac2db977a)
 * [ ] [feature(cloudcmd) add support of env variable CLOUDCMD_CONSOLE](https://github.com/coderaiser/cloudcmd/commit/b232d4c27e4ee427cc73b762e1e743cbf1cdd4d2)
 * [ ] [feature(contact) add ability to hide contact button with --no-contact (#125)](https://github.com/coderaiser/cloudcmd/commit/a5656d15b41bc5b9ec88f8d6b43f5bfcfd112173)

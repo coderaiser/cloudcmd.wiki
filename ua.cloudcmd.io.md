@@ -11,6 +11,7 @@
 Для додавання перекладу слід змінити вміст файлу [index.md] (https://github.com/cloudcmd/ua/edit/gh-pages/index.md).
 Нижче надано список коммітів для перекладу. Останні правки зверху.
 
+* [ ] [feature(vim) add hot keys](https://github.com/coderaiser/cloudcmd/commit/324022743bac7a1ef76ad8b8fd68205c9bf06e1b)
 * [ ] [feature(key) add ability to pack files with Alt + F5](https://github.com/coderaiser/cloudcmd/commit/8bf1ea1d4ab48fd3e84f0a8a9fc7a3b91f13eaca)
 * [ ] [feature(key) add ability to extract archives with Alt + F9](https://github.com/coderaiser/cloudcmd/commit/02f3d3b271806b0e5f99b988af51f04c746e6200)
 * [ ] [feature(cloudcmd) add now demo](https://github.com/coderaiser/cloudcmd/commit/d6bb29d962ac025c66ea5cfeb2cff2acd7acc6b9)

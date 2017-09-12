@@ -10,6 +10,7 @@
 Для добавления перевода следует изменить содержимое файла [index.md](https://github.com/cloudcmd/ru/edit/gh-pages/index.md).
 Ниже представлен список непереведенных коммитов. Последние правки сверху.
 
+* [ ] [feature(vim) add find support with: "/", "n" and "N"](https://github.com/coderaiser/cloudcmd/commit/2edf7f83219a3e3632cc237e7b5ff1ea4f0caa25)
 * [ ] [feature(vim) add hot keys](https://github.com/coderaiser/cloudcmd/commit/324022743bac7a1ef76ad8b8fd68205c9bf06e1b)
 * [ ] [feature(key) add ability to pack files with Alt + F5](https://github.com/coderaiser/cloudcmd/commit/8bf1ea1d4ab48fd3e84f0a8a9fc7a3b91f13eaca)
 * [ ] [feature(key) add ability to extract archives with Alt + F9](https://github.com/coderaiser/cloudcmd/commit/02f3d3b271806b0e5f99b988af51f04c746e6200)

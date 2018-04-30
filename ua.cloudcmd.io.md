@@ -40,7 +40,7 @@
 * [ ] [docs(help) add configDialog](https://github.com/coderaiser/cloudcmd/commit/9d3556e557fc33481ddfffd650bf1fbc7368dc8a)
 * [ ] [feature(cloudcmd) add --no-config-dialog: add ability to hide config dialog](https://github.com/coderaiser/cloudcmd/commit/b4c5b5a77ac689b4351025557e1f46e20c039da8)
 * [x] [docs(readme) Get involved](https://github.com/coderaiser/cloudcmd/commit/7645daa9f63a08a115f83fbed6ab761ef352e8c0) ([#63c0428](https://github.com/cloudcmd/ua/pull/3/commits/63c04285eb25122de575838134f5479fa3bf2d32))
-* [x] [docs(readme) es2015-ify](https://github.com/coderaiser/cloudcmd/commit/3a9963c81bd8dda51000476a46ff65cf1a867184) ([#be83cbb](https://github.com/cloudcmd/ua/commit/be83cbb888fd0a6a2235aa65fdcb6c92570055b4)
+* [x] [docs(readme) es2015-ify](https://github.com/coderaiser/cloudcmd/commit/3a9963c81bd8dda51000476a46ff65cf1a867184) ([#be83cbb](https://github.com/cloudcmd/ua/commit/be83cbb888fd0a6a2235aa65fdcb6c92570055b4))
 * [x] [feature(cloudcmd) add deepword](https://github.com/coderaiser/cloudcmd/commit/e7467199f2086af4ea47295d3d77a130bd1af8fc) ([#314caa0](https://github.com/cloudcmd/ua/pull/2/commits/314caa0fcce54a848b149661719f1403a4c50014))
 * [x] [docs(readme) add Android](https://github.com/coderaiser/cloudcmd/commit/5a80010df5bdaf92fa5878b964f383ea899b4c65) ([#596e27](https://github.com/cloudcmd/ua/commit/596e27504e119254271116b596adfc3952798417))
 * [x] [docs(help) "```" -> "`"](https://github.com/coderaiser/cloudcmd/commit/cb753ec0486fdcd01cf47c041aa13c41726c8c62) ([#fbeace9](https://github.com/cloudcmd/ua/commit/fbeace9a87b7a6dabac93a11b9137491415f03f8))

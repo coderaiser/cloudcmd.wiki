@@ -1,4 +1,5 @@
 * [Home](https://github.com/coderaiser/cloudcmd/wiki/Home)
 * [Website](https://cloudcmd.io)
+* [User Menu CookBook](https://github.com/coderaiser/cloudcmd/wiki/User-Menu-Cookbook)
 * [Modules](https://github.com/coderaiser/cloudcmd/wiki/Modules)
 * [Applications](https://github.com/coderaiser/cloudcmd/wiki/Applications)

@@ -174,7 +174,7 @@ module.exports = {
             closeMessage: 'Press any button to close Terminal',
         });
 
-        CloudCmd.refresh();
+        await CloudCmd.refresh();
     },
     'P - Build Prod': async ({CloudCmd}) => {
         await CloudCmd.TerminalRun.show({
@@ -183,7 +183,7 @@ module.exports = {
             autoClose: true,
         });
 
-        CloudCmd.refresh();
+        await CloudCmd.refresh();
     },
 }
 ```

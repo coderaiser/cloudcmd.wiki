@@ -115,6 +115,7 @@ module.exports =
             getCurrentByName,
             selectFile,
         } = DOM;
+        
         const {
             files,
             filesPassive,

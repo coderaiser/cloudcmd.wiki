@@ -50,7 +50,7 @@ module.exports = {
         // create mp3 directory
         await IO.write(`${mp3Dir}?dir`);
         
-        // move *.mp3 files to a mp3 directory
+        // move *.mp3 files to mp3 directory
         await IO.mv({
             from: dirPath,
             to: mp3Dir,

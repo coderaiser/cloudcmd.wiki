@@ -161,3 +161,29 @@ function compare(a, b) {
     return result;
 }
 ```
+
+## Execute Npm Script
+
+```js
+module.exports = {
+    'D - Build Dev': async ({CloudCmd}) => {
+        await CloudCmd.TerminalRun.show({
+            command: 'npm run build:client:dev',
+            autoClose: false,
+            // custom close message
+            closeMessage: 'Press any button to close Terminal',
+        });
+
+        CloudCmd.refresh();
+    },
+    'P - Build Prod': async ({CloudCmd}) => {
+        await CloudCmd.TerminalRun.show({
+            command: 'npm run build:client',
+            // close window when done
+            autoClose: true,
+        });
+
+        CloudCmd.refresh();
+    },
+}
+```

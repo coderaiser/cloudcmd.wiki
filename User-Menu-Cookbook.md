@@ -1,7 +1,7 @@
 User Menu is a power feature of `Cloud Commander` that was added in [v12.2.0](https://github.com/coderaiser/cloudcmd/releases/tag/v12.2.0).
 
 If you create file `.cloudcmd.menu.js` in the `HOME` or any top-level directory, it will be used when you press
-`F2`. If you enabled it before with help of `--user-menu` command line flag.
+`F2`.
 
 Here you can find ready to use scripts for your `user menu`.
 You can combine them in any way, and also add yours 😉.

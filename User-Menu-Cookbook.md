@@ -25,11 +25,13 @@ const {
     clipboard = {writeText}
 } = navigator;
 
-'F6 - Copy URL to Current File': async ({DOM}) => {
-    const {path} = DOM.CurrentInfo;
-    const url = `${window.location.href}${path}`;
+export default {
+    'F6 - Copy URL to Current File': async ({DOM}) => {
+        const {path} = DOM.CurrentInfo;
+        const url = `${window.location.href}${path}`;
     
-    await clipboard.writeText(url);
+       await clipboard.writeText(url);
+    }
 }
 
 async function writeText(value) {

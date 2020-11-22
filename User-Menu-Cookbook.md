@@ -21,34 +21,14 @@ module.exports = {
 ## Copy URL to current file
 
 ```js
-const {
-    clipboard = {writeText}
-} = navigator;
-
 export default {
     'F6 - Copy URL to Current File': async ({DOM}) => {
         const {path} = DOM.CurrentInfo;
         const url = `${window.location.href}${path}`;
-    
-       await clipboard.writeText(url);
+        const {default: clipboard}  = await import('https://cdn.skypack.dev/@cloudcmd/clipboard');
+        
+        await clipboard.writeText(url); 
     }
-}
-
-async function writeText(value) {
-    const el = document.createElement('textarea');
-
-    el.value = value;
-
-    document.body.appendChild(el);
-    el.select();
-
-    const is = document.execCommand('copy');
-    document.body.removeChild(el);
-
-    if (is)
-        return;
-
-    return Promise.reject();
 }
 ```
 

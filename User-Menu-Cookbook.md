@@ -41,24 +41,26 @@ const isMp3 = (a) => /\.mp3$/.test(a);
 
 module.exports = {
     'F - Convert flac to mp3': async ({DOM, CloudCmd}) => {
+         const {IO, CurrentInfo} = DOM;
+
+        const root = CloudCmd.config('root');
+        const {dirPath, files} = CurrentInfo;
+        const cwd = `${root}${dirPath}`;
+
         const convert = 'for f in *.flac; do ffmpeg -vsync 2 -i "$f" -b:a 320k "${f%flac}mp3"; done';
-        const command = `bash -c '${convert}'`;
-        
         const exitCode = await CloudCmd.TerminalRun.show({
-            command,
+            cwd,
+            command: `bash -c '${convert}'`,
         });
-        
+
         if (exitCode)
             return;
-        
+
         await CloudCmd.refresh();
-        
-        const {IO, CurrentInfo} = DOM;
-        
-        // get mp3 file names
-        const {dirPath, files} = CurrentInfo;
+
+        const to = `${cwd}mp3`;
+
         const names = DOM.getFilenames(files);
-        const mp3Dir = `${dirPath}mp3`;
         const mp3Names = names.filter(isMp3);
         
         await IO.createDirectory(mp3Dir);      

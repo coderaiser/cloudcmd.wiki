@@ -60,7 +60,7 @@ export default {
 
         await CloudCmd.refresh();
 
-        const to = `${cwd}mp3`;
+        const mp3Dir = `${cwd}mp3`;
 
         const names = DOM.getFilenames(files);
         const mp3Names = names.filter(isMp3);

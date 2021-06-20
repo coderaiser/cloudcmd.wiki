@@ -61,7 +61,7 @@ export default {
         const names = DOM.getFilenames(CurrentInfo.files);
         const mp3Names = names.filter(isMp3);
 
-        const from = cwd.replace(root, '/');
+        const from = CurrentInfo.dirPath;
         const to = `${from}mp3`
 
         await IO.move(from, to, mp3Names);

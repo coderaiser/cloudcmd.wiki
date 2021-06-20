@@ -40,7 +40,7 @@ Simple example of running bash scripts with help of `TerminalRun`.
 const isMp3 = (a) => /\.mp3$/.test(a);
 
 export default {
-    'F - Convert flac to mp3': async ({DOM, CloudCmd}) => {
+     'F - Convert flac to mp3': async ({DOM, CloudCmd}) => {
         const {IO, CurrentInfo} = DOM;
 
         const root = CloudCmd.config('root');
@@ -61,9 +61,10 @@ export default {
         const names = DOM.getFilenames(CurrentInfo.files);
         const mp3Names = names.filter(isMp3);
 
-        const mp3Dir = `${cwd}/mp3`;
-        await IO.move(cwd, mp3Dir, mp3Names);
+        const from = cwd.replace(root, '/');
+        const to = `${from}mp3`
 
+        await IO.move(from, to, mp3Names);
         await CloudCmd.refresh();
     },
 };

@@ -32,7 +32,7 @@ export default {
 }
 ```
 
-## Convert flac to mp3
+## Convert `*.flac` or `*.mp4` to `*.mp3` and put to `mp3` directory.
 
 Simple example of running bash scripts with help of `TerminalRun`.
 

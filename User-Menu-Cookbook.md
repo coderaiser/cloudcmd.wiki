@@ -40,9 +40,6 @@ Simple example of running bash scripts with help of `TerminalRun`.
 const isMp3 = (a) => /\.mp3$/.test(a);
 
 export default {
-const isMp3 = (a) => /\.mp3$/.test(a);
-
-export default {
     'F - Convert flac to mp3': async ({DOM, CloudCmd}) => {
         const command = 'for f in *.flac; do ffmpeg -vsync 2 -i "$f" -b:a 320k "${f%flac}mp3"; done';
         convert(command, {

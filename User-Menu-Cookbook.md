@@ -73,7 +73,6 @@ async function convert(command, {DOM, CloudCmd}) {
     if (exitCode)
         return Dialog.alert(`☝️ Looks like something bad happend. Exit code: ${exitCode}`);
 
-    await IO.createDirectory(`${cwd}/mp3`);
     await CloudCmd.refresh();
 
     const names = DOM.getFilenames(CurrentInfo.files);

@@ -18,6 +18,23 @@ export default {
 };
 ```
 
+## Change directory
+
+```js
+export default {
+    'R - cd /': async ({CloudCmd}) => {
+        CloudCmd.loadDir({
+            path: '/'
+        });
+    },
+    'H - cd ~': async ({CloudCmd}) => {
+        CloudCmd.loadDir({
+            path: '/Users/coderaiser'
+        });
+    },
+}
+```
+
 ## Copy URL to current file
 
 ```js

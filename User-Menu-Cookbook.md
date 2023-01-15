@@ -85,7 +85,7 @@ export default {
             `
         });
         
-        View.show(element, {
+        await View.show(element, {
             autoSize: true,
         });
     },

@@ -62,7 +62,7 @@ export default {
         if (!url)
             return;
         
-       const {default: createElement}  = await import('https://cdn.skypack.dev/@cloudcmd/create-element')
+        const {default: createElement}  = await import('https://cdn.skypack.dev/@cloudcmd/create-element')
         
         const element = createElement('iframe', {
             id: 'youtube-to-mp3',

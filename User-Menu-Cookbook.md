@@ -23,14 +23,10 @@ export default {
 ```js
 export default {
     'R - cd /': async ({CloudCmd}) => {
-        await CloudCmd.loadDir({
-            path: '/'
-        });
+        await CloudCmd.changeDir('/');
     },
     'H - cd ~': async ({CloudCmd}) => {
-        await CloudCmd.loadDir({
-            path: '/Users/coderaiser'
-        });
+        await CloudCmd.changeDir('/Users/coderaiser');
     },
 }
 ```

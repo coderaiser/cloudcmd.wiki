@@ -18,6 +18,20 @@ export default {
 };
 ```
 
+## Change date format
+
+export default {
+    'U - Format date': ({CloudFunc}) => {
+        CloudFunc.dateFormatter((str) => {
+            const [day, month, year] = str.split('.');
+            const date = new Date(year, month - 1, day);
+            
+            return date.toLocaleDateString();
+        });
+    },
+}
+
+
 ## Change directory
 
 ```js

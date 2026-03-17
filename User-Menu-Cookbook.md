@@ -20,6 +20,7 @@ export default {
 
 ## Change date format
 
+```js
 export default {
     'U - Format date': ({CloudFunc}) => {
         CloudFunc.dateFormatter((str) => {
@@ -30,7 +31,7 @@ export default {
         });
     },
 }
-
+```
 
 ## Change directory
 
